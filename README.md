@@ -17,9 +17,6 @@
 <a href="https://www.linkedin.com/in/sayali-awari-%E3%82%B5%E3%83%A4%E3%83%AA%E3%83%BB%E3%82%A2%E3%83%AF%E3%83%AA%EF%BC%89">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://x.com/sanketsahane56">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
 
 </div>
 
