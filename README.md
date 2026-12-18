@@ -62,7 +62,7 @@
 
 ---
 <div align="center">
-### 💡 Turning Data into Insights, One Project at a Time.
+💡 Turning Data into Insights, One Project at a Time.
 
 **Thanks for visiting my GitHub profile!** ❤️
 
