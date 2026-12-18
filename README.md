@@ -61,7 +61,7 @@
 </div>
 
 ---
-
+<div align="center">
 ### 💡 Turning Data into Insights, One Project at a Time.
 
 **Thanks for visiting my GitHub profile!** ❤️
@@ -69,7 +69,6 @@
 ### Let's Connect and Build Something Meaningful 🤝
 
 ---
-
 <a href="[https://www.linkedin.com/in/sanket-sahane-461003332/](https://www.linkedin.com/in/sayali-awari-%E3%82%B5%E3%83%A4%E3%83%AA%E3%83%BB%E3%82%A2%E3%83%AF%E3%83%AA%EF%BC%89-8767943a8?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
 <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
